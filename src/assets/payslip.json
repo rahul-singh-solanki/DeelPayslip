@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "fromDate": "2023-01-01",
+    "toDate": "2023-01-31",
+    "amount": 2487.50,
+    "file": "payslips/2023/payslip_january_2023.png"
+  },
+  {
+    "id": 2,
+    "fromDate": "2023-02-01",
+    "toDate": "2023-02-28",
+    "amount": 2356.75,
+    "file": "payslips/2023/payslip_february_2023.pdf"
+  },
+  {
+    "id": 3,
+    "fromDate": "2023-03-01",
+    "toDate": "2023-03-31",
+    "amount": 2543.20,
+    "file": "payslips/2023/payslip_march_2023.pdf"
+  },
+  {
+    "id": 4,
+    "fromDate": "2023-04-01",
+    "toDate": "2023-04-30",
+    "amount": 2412.90,
+    "file": "payslips/2023/payslip_april_2023.pdf"
+  },
+  {
+    "id": 5,
+    "fromDate": "2023-05-01",
+    "toDate": "2023-05-31",
+    "amount": 2598.40,
+    "file": "payslips/2023/payslip_may_2023.pdf"
+  },
+  {
+    "id": 6,
+    "fromDate": "2023-06-01",
+    "toDate": "2023-06-30",
+    "amount": 2324.65,
+    "file": "payslips/2023/payslip_june_2023.pdf"
+  },
+  {
+    "id": 7,
+    "fromDate": "2023-07-01",
+    "toDate": "2023-07-31",
+    "amount": 2471.30,
+    "file": "payslips/2023/payslip_july_2023.png"
+  },
+  {
+    "id": 8,
+    "fromDate": "2023-08-01",
+    "toDate": "2023-08-31",
+    "amount": 2389.85,
+    "file": "payslips/2023/payslip_august_2023.pdf"
+  },
+  {
+    "id": 9,
+    "fromDate": "2023-09-01",
+    "toDate": "2023-09-30",
+    "amount": 2556.20,
+    "file": "payslips/2023/payslip_september_2023.png"
+  },
+  {
+    "id": 10,
+    "fromDate": "2023-10-01",
+    "toDate": "2023-10-31",
+    "amount": 2445.70,
+    "file": "payslips/2023/payslip_october_2023.pdf"
+  },
+  {
+    "id": 11,
+    "fromDate": "2023-11-01",
+    "toDate": "2023-11-30",
+    "amount": 2501.25,
+    "file": "payslips/2023/payslip_november_2023.png"
+  },
+  {
+    "id": 12,
+    "fromDate": "2023-12-01",
+    "toDate": "2023-12-31",
+    "amount": 2587.90,
+    "file": "payslips/2023/payslip_december_2023_bonus.pdf"
+  },
+  {
+    "id": 13,
+    "fromDate": "2024-01-01",
+    "toDate": "2024-01-31",
+    "amount": 2368.40,
+    "file": "payslips/2024/payslip_january_2024.png"
+  },
+  {
+    "id": 14,
+    "fromDate": "2024-02-01",
+    "toDate": "2024-02-29",
+    "amount": 2492.15,
+    "file": "payslips/2024/payslip_february_2024.pdf"
+  },
+  {
+    "id": 15,
+    "fromDate": "2024-03-01",
+    "toDate": "2024-03-31",
+    "amount": 2534.80,
+    "file": "payslips/2024/payslip_march_2024.png"
+  },
+  {
+    "id": 16,
+    "fromDate": "2024-04-01",
+    "toDate": "2024-04-30",
+    "amount": 2423.55,
+    "file": "payslips/2024/payslip_april_2024.pdf"
+  },
+  {
+    "id": 17,
+    "fromDate": "2024-05-01",
+    "toDate": "2024-05-31",
+    "amount": 2578.30,
+    "file": "payslips/2024/payslip_may_2024.png"
+  },
+  {
+    "id": 18,
+    "fromDate": "2024-06-01",
+    "toDate": "2024-06-30",
+    "amount": 2347.90,
+    "file": "payslips/2024/payslip_june_2024.pdf"
+  },
+  {
+    "id": 19,
+    "fromDate": "2024-07-01",
+    "toDate": "2024-07-31",
+    "amount": 2465.25,
+    "file": "payslips/2024/payslip_july_2024.png"
+  },
+  {
+    "id": 20,
+    "fromDate": "2024-08-01",
+    "toDate": "2024-08-31",
+    "amount": 2512.60,
+    "file": "payslips/2024/payslip_august_2024.pdf"
+  },
+  {
+    "id": 21,
+    "fromDate": "2024-09-01",
+    "toDate": "2024-09-30",
+    "amount": 2395.75,
+    "file": "payslips/2024/payslip_september_2024.png"
+  },
+  {
+    "id": 22,
+    "fromDate": "2024-10-01",
+    "toDate": "2024-10-31",
+    "amount": 2567.40,
+    "file": "payslips/2024/payslip_october_2024.pdf"
+  },
+  {
+    "id": 23,
+    "fromDate": "2024-11-01",
+    "toDate": "2024-11-30",
+    "amount": 2438.85,
+    "file": "payslips/2024/payslip_november_2024.png"
+  },
+  {
+    "id": 24,
+    "fromDate": "2024-12-01",
+    "toDate": "2024-12-31",
+    "amount": 2591.50,
+    "file": "payslips/2024/payslip_december_2024_bonus.png"
+  }
+]
