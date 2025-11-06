@@ -5,6 +5,7 @@ import { useAppSelector } from "hooks/useAppSelector"
 import Card from "components/Payslip/Card"
 import { StackScreen, StackNavigationProp } from "types/RootStackParams"
 import { Colors } from "theme/Colors"
+import { KeyExtractor } from "utils/keyExtractor"
 
 type HomeProps = {}
 type HomeScreen = React.FC<HomeProps & StackNavigationProp<StackScreen.HOME>>
@@ -24,7 +25,9 @@ const Home: HomeScreen = ({ navigation }) => {
     <View style={styles.container}>
       <FlatList<PaySlipModel>
         data={payslips}
-        keyExtractor={item => item.id.toString()}
+        keyExtractor={KeyExtractor}
+        initialNumToRender={7}
+        windowSize={5}
         renderItem={renderItem}
       />
     </View>
