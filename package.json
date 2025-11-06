@@ -23,6 +23,18 @@
     "react-native-size-matters": "0.4.2",
     "react-redux": "9.2.0"
   },
+  "codegenConfig": {
+    "name": "DeelPayslipSpecs",
+    "type": "all",
+    "jsSrcsDir": "./specs",
+    "android": {
+      "javaPackageName": "com.deelpayslip"
+    },
+    "ios": {
+      "modulesProvider": {
+        "NativeFileViewer": "NativeFileViewer"
+      }
+    }
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",

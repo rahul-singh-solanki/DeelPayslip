@@ -11,6 +11,9 @@
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		B728A77F2EBCD48800CFADA8 /* NativeFileViewer.mm in Sources */ = {isa = PBXBuildFile; fileRef = B728A77E2EBCD48800CFADA8 /* NativeFileViewer.mm */; };
+		B7CD2F4A2EBCA1830057732D /* sample.png in Resources */ = {isa = PBXBuildFile; fileRef = B7CD2F492EBCA1830057732D /* sample.png */; };
+		B7CD2F4B2EBCA1830057732D /* sample.pdf in Resources */ = {isa = PBXBuildFile; fileRef = B7CD2F482EBCA1830057732D /* sample.pdf */; };
 		D43C1E21745839215D96146B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
@@ -24,6 +27,11 @@
 		5DCACB8F33CDC322A6C60F78 /* libPods-DeelPayslip.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-DeelPayslip.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = DeelPayslip/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = DeelPayslip/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		B728A77A2EBCD44300CFADA8 /* NativeFileViewer.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NativeFileViewer.h; sourceTree = "<group>"; };
+		B728A77B2EBCD47400CFADA8 /* DeelPayslip-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "DeelPayslip-Bridging-Header.h"; sourceTree = "<group>"; };
+		B728A77E2EBCD48800CFADA8 /* NativeFileViewer.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = NativeFileViewer.mm; sourceTree = "<group>"; };
+		B7CD2F482EBCA1830057732D /* sample.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = sample.pdf; sourceTree = "<group>"; };
+		B7CD2F492EBCA1830057732D /* sample.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sample.png; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -47,6 +55,10 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				B7CD2F482EBCA1830057732D /* sample.pdf */,
+				B7CD2F492EBCA1830057732D /* sample.png */,
+				B728A7802EBCD49000CFADA8 /* TurboModules */,
+				B728A77B2EBCD47400CFADA8 /* DeelPayslip-Bridging-Header.h */,
 			);
 			name = DeelPayslip;
 			sourceTree = "<group>";
@@ -87,6 +99,15 @@
 				13B07F961A680F5B00A75B9A /* DeelPayslip.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B728A7802EBCD49000CFADA8 /* TurboModules */ = {
+			isa = PBXGroup;
+			children = (
+				B728A77A2EBCD44300CFADA8 /* NativeFileViewer.h */,
+				B728A77E2EBCD48800CFADA8 /* NativeFileViewer.mm */,
+			);
+			path = TurboModules;
 			sourceTree = "<group>";
 		};
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
@@ -131,7 +152,7 @@
 				LastUpgradeCheck = 1210;
 				TargetAttributes = {
 					13B07F861A680F5B00A75B9A = {
-						LastSwiftMigration = 1120;
+						LastSwiftMigration = 2600;
 					};
 				};
 			};
@@ -161,6 +182,8 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				D43C1E21745839215D96146B /* PrivacyInfo.xcprivacy in Resources */,
+				B7CD2F4A2EBCA1830057732D /* sample.png in Resources */,
+				B7CD2F4B2EBCA1830057732D /* sample.pdf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -191,9 +214,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-DeelPayslip/Pods-DeelPayslip-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-DeelPayslip/Pods-DeelPayslip-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -230,9 +257,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-DeelPayslip/Pods-DeelPayslip-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-DeelPayslip/Pods-DeelPayslip-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -247,6 +278,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				B728A77F2EBCD48800CFADA8 /* NativeFileViewer.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -275,6 +307,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = DeelPayslip;
+				SWIFT_OBJC_BRIDGING_HEADER = "DeelPayslip-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -302,6 +335,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = DeelPayslip;
+				SWIFT_OBJC_BRIDGING_HEADER = "DeelPayslip-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
 			};
